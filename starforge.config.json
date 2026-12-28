@@ -14,6 +14,7 @@
     "heatmap",
     "opensource",
     "rhythm",
+    "quote",
     "links"
   ],
   "techStack": {
@@ -51,5 +52,6 @@
   "width": 64,
   "height": 32,
   "frames": 2,
-  "legend": false
+  "legend": false,
+  "quotes": "quotes.json"
 }

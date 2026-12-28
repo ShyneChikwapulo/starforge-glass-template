@@ -15,6 +15,11 @@ repository is public.
 
 `"heroText"` replaces the sentence on the hero with your own, up to 220 characters.
 
+## Your quotes
+
+`quotes.json` holds the quote of the day. One is picked each day, and every one is shown before any
+repeats. Replace them with your own: each needs `text`, and may have `author` and `source`.
+
 ## Good to know
 
 - The page follows GitHub's light and dark themes.
