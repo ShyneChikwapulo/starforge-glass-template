@@ -7,11 +7,10 @@
   "hero": true,
   "page": true,
   "infoCards": [
+    "graph",
     "overview",
     "tech",
-    "graph",
     "languages",
-    "heatmap",
     "opensource",
     "rhythm",
     "quote",
