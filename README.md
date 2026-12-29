@@ -39,6 +39,11 @@
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card.svg?v=a0520dbbf3" alt="When I contribute" width="100%" />
 </picture><br>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=a0520dbbf3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card-light.svg?v=a0520dbbf3" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=a0520dbbf3" alt="Quote of the day" width="100%" />
+</picture><br>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=a0520dbbf3" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card-light.svg?v=a0520dbbf3" />
   <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=a0520dbbf3" alt="How to reach me" width="100%" />
