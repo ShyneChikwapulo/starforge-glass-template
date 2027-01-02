@@ -1,52 +1,52 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero.svg?v=d53fea21f8" alt="My GitHub identity card" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/hero.svg?v=2cdca75a10" alt="My GitHub identity card" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card.svg?v=d53fea21f8" alt="My contributions as a bar graph" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/graph-card.svg?v=2cdca75a10" alt="My contributions as a bar graph" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card.svg?v=d53fea21f8" alt="Overview of my GitHub activity" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/overview-card.svg?v=2cdca75a10" alt="Overview of my GitHub activity" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card.svg?v=d53fea21f8" alt="Technologies I work with" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/tech-card.svg?v=2cdca75a10" alt="Technologies I work with" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card.svg?v=d53fea21f8" alt="My languages" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/languages-card.svg?v=2cdca75a10" alt="My languages" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card.svg?v=d53fea21f8" alt="My pull requests and contributions" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/opensource-card.svg?v=2cdca75a10" alt="My pull requests and contributions" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card.svg?v=d53fea21f8" alt="When I contribute" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/rhythm-card.svg?v=2cdca75a10" alt="When I contribute" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=d53fea21f8" alt="Quote of the day" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/quote-card.svg?v=2cdca75a10" alt="Quote of the day" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=d53fea21f8" alt="How to reach me" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/links-card.svg?v=2cdca75a10" alt="How to reach me" width="100%" />
 </picture><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer.svg?v=d53fea21f8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer-light.svg?v=d53fea21f8" />
-  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer.svg?v=d53fea21f8" alt="Made with Starforge" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer.svg?v=2cdca75a10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer-light.svg?v=2cdca75a10" />
+  <img align="top" src="https://raw.githubusercontent.com/ShyneChikwapulo/starforge-glass-template/starforge-assets/footer.svg?v=2cdca75a10" alt="Made with Starforge" width="100%" />
 </picture>
 
 <div align="center">
